@@ -13,7 +13,7 @@ public class LateCancellationTest {
 
         assertTrue(rules.isLateCancellation(now, start));
     }
-   /* @Test
+    @Test
     void cancellationAtFourHours() {
         SessionRules rules = new SessionRules();
 
@@ -21,8 +21,8 @@ public class LateCancellationTest {
         LocalDateTime start = now.plusHours(4);
 
         assertFalse(rules.isLateCancellation(now, start));
-    }*/
-    /*
+    }
+    
     @Test
     void cancellationAboveFourHours() {
         SessionRules rules = new SessionRules();
@@ -31,5 +31,5 @@ public class LateCancellationTest {
         LocalDateTime start = now.plusHours(5);
 
         assertFalse(rules.isLateCancellation(now, start));
-    }*/
+    }
 }
